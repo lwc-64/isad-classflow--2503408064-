@@ -3,28 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ClassFlow 课堂账本 · 过程数据入仓与公平考核</title>
-  <meta name="description" content="ClassFlow 课堂账本：把课堂过程数据封账进 GitHub 仓库，以可复算抽签、机会均衡与可解释复核提升课堂考核的公平性与智能性。">
+  <title>ClassFlow 课堂账本 · 首页</title>
+  <meta name="description" content="ClassFlow 课堂站点：身份与签到、学生访问地址、学期校历，以及本堂课的过程数据账本摘要。">
   <link rel="stylesheet" href="D5-成果物与变更说明/assets/styles.css">
 </head>
-<body>
-<div class="app">
-  <aside class="rail">
-    <div class="brand">
-      <div class="brand-seal" aria-hidden="true">账</div>
-      <div>
-        <div class="brand-name">ClassFlow 课堂账本</div>
-        <div class="brand-sub">LEDGER · EVIDENCE · FAIRNESS</div>
-      </div>
-    </div>
-    <nav class="nav" id="nav" aria-label="主导航"></nav>
-    <div class="rail-foot" id="railFoot"></div>
-  </aside>
-  <div class="main">
-    <header class="topbar" id="topbar"></header>
-    <main class="view" id="view"></main>
+<body data-page="home">
+<header class="site-nav">
+  <div class="site-nav-inner">
+    <div class="site-brand"><img src="https://www.suda.edu.cn/images/2.jpg" width="329" height="104" alt="苏州大学" onerror="this.parentNode.classList.add('is-fallback')"><span class="brand-fallback"><b>苏州大学</b><span>ClassFlow · 课堂账本</span></span></div>
   </div>
-</div>
+  <nav class="site-menu" aria-label="页面导航">
+    <div class="site-menu-inner">
+      <a href="index.html" aria-current="page">首页</a>
+      <a href="D5-成果物与变更说明/pages/classroom.html">课堂现场</a>
+      <a href="D5-成果物与变更说明/pages/course-settings.html">课程设置</a>
+      <a href="D5-成果物与变更说明/pages/course-rules.html">课程规则</a>
+      <a href="D5-成果物与变更说明/pages/data-statistics.html">数据统计</a>
+      <a href="D5-成果物与变更说明/pages/archive.html">课堂账本</a>
+    </div>
+  </nav>
+</header>
+<main class="page">
+  <div class="page-head">
+    <h1 class="page-title">ClassFlow 课堂</h1>
+    <p class="page-lead">苏州大学 · 信息系统分析与设计 · 2026 秋季学期 · 第 12 讲</p>
+  </div>
+  <div id="app"></div>
+</main>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="D5-成果物与变更说明/assets/core.js"></script>
 <script src="D5-成果物与变更说明/assets/demo.js"></script>
